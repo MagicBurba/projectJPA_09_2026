@@ -13,7 +13,7 @@
 
     alter table socio_palestra 
        drop 
-       foreign key FK6vuimd1p9npmb28l93wouo0rn;
+       foreign key FKx1r6i4l4gr6iyvj9lla4fe4y;
 
     drop table if exists abbonamento_attivita;
 
@@ -21,7 +21,7 @@
 
     drop table if exists attivita_palestra;
 
-    drop table if exists `certificato medico`;
+    drop table if exists certificato_medico;
 
     drop table if exists messaggi_systema;
 

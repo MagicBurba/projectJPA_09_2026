@@ -19,7 +19,7 @@
         primary key (id)
     ) engine=InnoDB;
 
-    create table `certificato medico` (
+    create table certificato_medico (
         data_certificato date,
         id integer not null auto_increment,
         tipo_certificato bit,
@@ -65,6 +65,6 @@
        references socio_palestra (id);
 
     alter table socio_palestra 
-       add constraint FK6vuimd1p9npmb28l93wouo0rn 
+       add constraint FKx1r6i4l4gr6iyvj9lla4fe4y 
        foreign key (certificato_id) 
-       references `certificato medico` (id);
+       references certificato_medico (id);

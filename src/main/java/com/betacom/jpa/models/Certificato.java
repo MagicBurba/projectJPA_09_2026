@@ -15,7 +15,7 @@ import lombok.Setter;
 @Getter
 @Setter
 @Entity
-@Table (name="certificato medico")
+@Table (name="certificato_medico")
 public class Certificato {
 	
 	@Id
