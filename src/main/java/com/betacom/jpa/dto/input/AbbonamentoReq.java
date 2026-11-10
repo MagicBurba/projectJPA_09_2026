@@ -2,6 +2,8 @@ package com.betacom.jpa.dto.input;
 
 import java.time.LocalDate;
 
+import com.fasterxml.jackson.annotation.JsonFormat;
+
 import jakarta.validation.constraints.NotNull;
 import lombok.Getter;
 import lombok.Setter;
@@ -15,6 +17,7 @@ public class AbbonamentoReq {
 	private Integer id;
 	
 	@NotNull(groups = ValidationGroup.Create.class , message = "abbo-no-data" )	
+	@JsonFormat(pattern = "yyyy-MM-dd")
 	private LocalDate dataAbbonamento;
 	
 	private Integer durataAbbonamento;
