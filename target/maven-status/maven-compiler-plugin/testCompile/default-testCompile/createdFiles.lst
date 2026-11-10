@@ -1,0 +1,11 @@
+com\betacom\jpa\ProjectJpaApplicationTests.class
+com\betacom\jpa\socio\SocioControllerTest$1.class
+com\betacom\jpa\abbonamento\AbbonamentoControllerTest.class
+com\betacom\jpa\attivita\AttivitaControllerTest.class
+com\betacom\jpa\abbonamento\AbbonamentoServiceTest.class
+com\betacom\jpa\certificato\CertificatoControllerTest.class
+com\betacom\jpa\socio\SocioServiceTest.class
+com\betacom\jpa\certificato\CertificatoServiceTest.class
+com\betacom\jpa\socio\SocioControllerTest.class
+com\betacom\jpa\attivita\AttivitaServiceTest.class
+com\betacom\jpa\SuiteClass.class

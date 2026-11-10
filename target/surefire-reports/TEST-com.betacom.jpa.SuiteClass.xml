@@ -1,0 +1,378 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd" version="3.0.2" name="com.betacom.jpa.SuiteClass" time="17.945" tests="33" errors="0" skipped="0" failures="0" flakes="0">
+  <properties>
+    <property name="java.specification.version" value="25"/>
+    <property name="sun.cpu.isalist" value="amd64"/>
+    <property name="sun.jnu.encoding" value="Cp1252"/>
+    <property name="java.class.path" value="C:\Users\Betacom\eclipse-workspace\projectJPA\projectJPA_09_2026\target\test-classes;C:\Users\Betacom\eclipse-workspace\projectJPA\projectJPA_09_2026\target\classes;C:\Users\Betacom\.m2\repository\org\springframework\boot\spring-boot-starter-webmvc\4.1.2\spring-boot-starter-webmvc-4.1.2.jar;C:\Users\Betacom\.m2\repository\org\springframework\boot\spring-boot-starter\4.1.2\spring-boot-starter-4.1.2.jar;C:\Users\Betacom\.m2\repository\org\springframework\boot\spring-boot-starter-logging\4.1.2\spring-boot-starter-logging-4.1.2.jar;C:\Users\Betacom\.m2\repository\ch\qos\logback\logback-classic\1.5.38\logback-classic-1.5.38.jar;C:\Users\Betacom\.m2\repository\ch\qos\logback\logback-core\1.5.38\logback-core-1.5.38.jar;C:\Users\Betacom\.m2\repository\org\apache\logging\log4j\log4j-to-slf4j\2.25.5\log4j-to-slf4j-2.25.5.jar;C:\Users\Betacom\.m2\repository\org\apache\logging\log4j\log4j-api\2.25.5\log4j-api-2.25.5.jar;C:\Users\Betacom\.m2\repository\org\slf4j\jul-to-slf4j\2.0.20\jul-to-slf4j-2.0.20.jar;C:\Users\Betacom\.m2\repository\jakarta\annotation\jakarta.annotation-api\3.0.0\jakarta.annotation-api-3.0.0.jar;C:\Users\Betacom\.m2\repository\org\yaml\snakeyaml\2.6\snakeyaml-2.6.jar;C:\Users\Betacom\.m2\repository\org\springframework\boot\spring-boot-starter-jackson\4.1.2\spring-boot-starter-jackson-4.1.2.jar;C:\Users\Betacom\.m2\repository\org\springframework\boot\spring-boot-jackson\4.1.2\spring-boot-jackson-4.1.2.jar;C:\Users\Betacom\.m2\repository\tools\jackson\core\jackson-databind\3.1.7\jackson-databind-3.1.7.jar;C:\Users\Betacom\.m2\repository\com\fasterxml\jackson\core\jackson-annotations\2.21\jackson-annotations-2.21.jar;C:\Users\Betacom\.m2\repository\tools\jackson\core\jackson-core\3.1.7\jackson-core-3.1.7.jar;C:\Users\Betacom\.m2\repository\org\springframework\boot\spring-boot-starter-tomcat\4.1.2\spring-boot-starter-tomcat-4.1.2.jar;C:\Users\Betacom\.m2\repository\org\springframework\boot\spring-boot-starter-tomcat-runtime\4.1.2\spring-boot-starter-tomcat-runtime-4.1.2.jar;C:\Users\Betacom\.m2\repository\org\apache\tomcat\embed\tomcat-embed-core\11.0.27\tomcat-embed-core-11.0.27.jar;C:\Users\Betacom\.m2\repository\org\apache\tomcat\embed\tomcat-embed-websocket\11.0.27\tomcat-embed-websocket-11.0.27.jar;C:\Users\Betacom\.m2\repository\org\springframework\boot\spring-boot-tomcat\4.1.2\spring-boot-tomcat-4.1.2.jar;C:\Users\Betacom\.m2\repository\org\springframework\boot\spring-boot-http-converter\4.1.2\spring-boot-http-converter-4.1.2.jar;C:\Users\Betacom\.m2\repository\org\springframework\spring-web\7.0.10\spring-web-7.0.10.jar;C:\Users\Betacom\.m2\repository\org\springframework\spring-beans\7.0.10\spring-beans-7.0.10.jar;C:\Users\Betacom\.m2\repository\io\micrometer\micrometer-observation\1.17.2\micrometer-observation-1.17.2.jar;C:\Users\Betacom\.m2\repository\io\micrometer\micrometer-commons\1.17.2\micrometer-commons-1.17.2.jar;C:\Users\Betacom\.m2\repository\org\springframework\boot\spring-boot-webmvc\4.1.2\spring-boot-webmvc-4.1.2.jar;C:\Users\Betacom\.m2\repository\org\springframework\boot\spring-boot-servlet\4.1.2\spring-boot-servlet-4.1.2.jar;C:\Users\Betacom\.m2\repository\org\springframework\spring-webmvc\7.0.10\spring-webmvc-7.0.10.jar;C:\Users\Betacom\.m2\repository\org\springframework\spring-aop\7.0.10\spring-aop-7.0.10.jar;C:\Users\Betacom\.m2\repository\org\springframework\spring-expression\7.0.10\spring-expression-7.0.10.jar;C:\Users\Betacom\.m2\repository\org\springframework\boot\spring-boot-starter-webmvc-test\4.1.2\spring-boot-starter-webmvc-test-4.1.2.jar;C:\Users\Betacom\.m2\repository\org\springframework\boot\spring-boot-starter-jackson-test\4.1.2\spring-boot-starter-jackson-test-4.1.2.jar;C:\Users\Betacom\.m2\repository\org\springframework\boot\spring-boot-starter-test\4.1.2\spring-boot-starter-test-4.1.2.jar;C:\Users\Betacom\.m2\repository\org\springframework\boot\spring-boot-test\4.1.2\spring-boot-test-4.1.2.jar;C:\Users\Betacom\.m2\repository\org\springframework\boot\spring-boot-test-autoconfigure\4.1.2\spring-boot-test-autoconfigure-4.1.2.jar;C:\Users\Betacom\.m2\repository\com\jayway\jsonpath\json-path\2.10.0\json-path-2.10.0.jar;C:\Users\Betacom\.m2\repository\org\slf4j\slf4j-api\2.0.20\slf4j-api-2.0.20.jar;C:\Users\Betacom\.m2\repository\jakarta\xml\bind\jakarta.xml.bind-api\4.0.5\jakarta.xml.bind-api-4.0.5.jar;C:\Users\Betacom\.m2\repository\jakarta\activation\jakarta.activation-api\2.1.4\jakarta.activation-api-2.1.4.jar;C:\Users\Betacom\.m2\repository\net\minidev\json-smart\2.6.0\json-smart-2.6.0.jar;C:\Users\Betacom\.m2\repository\net\minidev\accessors-smart\2.6.0\accessors-smart-2.6.0.jar;C:\Users\Betacom\.m2\repository\org\ow2\asm\asm\9.7.1\asm-9.7.1.jar;C:\Users\Betacom\.m2\repository\org\assertj\assertj-core\3.27.7\assertj-core-3.27.7.jar;C:\Users\Betacom\.m2\repository\net\bytebuddy\byte-buddy\1.18.15\byte-buddy-1.18.15.jar;C:\Users\Betacom\.m2\repository\org\awaitility\awaitility\4.3.0\awaitility-4.3.0.jar;C:\Users\Betacom\.m2\repository\org\hamcrest\hamcrest\3.0\hamcrest-3.0.jar;C:\Users\Betacom\.m2\repository\org\junit\jupiter\junit-jupiter\6.0.3\junit-jupiter-6.0.3.jar;C:\Users\Betacom\.m2\repository\org\junit\jupiter\junit-jupiter-api\6.0.3\junit-jupiter-api-6.0.3.jar;C:\Users\Betacom\.m2\repository\org\junit\jupiter\junit-jupiter-params\6.0.3\junit-jupiter-params-6.0.3.jar;C:\Users\Betacom\.m2\repository\org\junit\jupiter\junit-jupiter-engine\6.0.3\junit-jupiter-engine-6.0.3.jar;C:\Users\Betacom\.m2\repository\org\mockito\mockito-core\5.23.0\mockito-core-5.23.0.jar;C:\Users\Betacom\.m2\repository\net\bytebuddy\byte-buddy-agent\1.18.15\byte-buddy-agent-1.18.15.jar;C:\Users\Betacom\.m2\repository\org\objenesis\objenesis\3.3\objenesis-3.3.jar;C:\Users\Betacom\.m2\repository\org\mockito\mockito-junit-jupiter\5.23.0\mockito-junit-jupiter-5.23.0.jar;C:\Users\Betacom\.m2\repository\org\skyscreamer\jsonassert\1.5.3\jsonassert-1.5.3.jar;C:\Users\Betacom\.m2\repository\com\vaadin\external\google\android-json\0.0.20131108.vaadin1\android-json-0.0.20131108.vaadin1.jar;C:\Users\Betacom\.m2\repository\org\springframework\spring-core\7.0.10\spring-core-7.0.10.jar;C:\Users\Betacom\.m2\repository\commons-logging\commons-logging\1.3.6\commons-logging-1.3.6.jar;C:\Users\Betacom\.m2\repository\org\springframework\spring-test\7.0.10\spring-test-7.0.10.jar;C:\Users\Betacom\.m2\repository\org\xmlunit\xmlunit-core\2.11.0\xmlunit-core-2.11.0.jar;C:\Users\Betacom\.m2\repository\org\springframework\boot\spring-boot-webmvc-test\4.1.2\spring-boot-webmvc-test-4.1.2.jar;C:\Users\Betacom\.m2\repository\org\springframework\boot\spring-boot-web-server\4.1.2\spring-boot-web-server-4.1.2.jar;C:\Users\Betacom\.m2\repository\org\springframework\boot\spring-boot-resttestclient\4.1.2\spring-boot-resttestclient-4.1.2.jar;C:\Users\Betacom\.m2\repository\org\springframework\boot\spring-boot-starter-data-jpa\4.1.2\spring-boot-starter-data-jpa-4.1.2.jar;C:\Users\Betacom\.m2\repository\org\springframework\boot\spring-boot-starter-jdbc\4.1.2\spring-boot-starter-jdbc-4.1.2.jar;C:\Users\Betacom\.m2\repository\com\zaxxer\HikariCP\7.0.2\HikariCP-7.0.2.jar;C:\Users\Betacom\.m2\repository\org\springframework\boot\spring-boot-data-jpa\4.1.2\spring-boot-data-jpa-4.1.2.jar;C:\Users\Betacom\.m2\repository\org\springframework\boot\spring-boot-data-commons\4.1.2\spring-boot-data-commons-4.1.2.jar;C:\Users\Betacom\.m2\repository\org\springframework\boot\spring-boot-persistence\4.1.2\spring-boot-persistence-4.1.2.jar;C:\Users\Betacom\.m2\repository\org\springframework\data\spring-data-commons\4.1.2\spring-data-commons-4.1.2.jar;C:\Users\Betacom\.m2\repository\org\springframework\boot\spring-boot-hibernate\4.1.2\spring-boot-hibernate-4.1.2.jar;C:\Users\Betacom\.m2\repository\org\springframework\boot\spring-boot-jpa\4.1.2\spring-boot-jpa-4.1.2.jar;C:\Users\Betacom\.m2\repository\jakarta\persistence\jakarta.persistence-api\3.2.0\jakarta.persistence-api-3.2.0.jar;C:\Users\Betacom\.m2\repository\org\hibernate\orm\hibernate-core\7.4.13.Final\hibernate-core-7.4.13.Final.jar;C:\Users\Betacom\.m2\repository\jakarta\transaction\jakarta.transaction-api\2.0.1\jakarta.transaction-api-2.0.1.jar;C:\Users\Betacom\.m2\repository\org\hibernate\models\hibernate-models\1.1.2\hibernate-models-1.1.2.jar;C:\Users\Betacom\.m2\repository\org\glassfish\jaxb\jaxb-runtime\4.0.9\jaxb-runtime-4.0.9.jar;C:\Users\Betacom\.m2\repository\org\glassfish\jaxb\jaxb-core\4.0.9\jaxb-core-4.0.9.jar;C:\Users\Betacom\.m2\repository\org\eclipse\angus\angus-activation\2.0.3\angus-activation-2.0.3.jar;C:\Users\Betacom\.m2\repository\org\glassfish\jaxb\txw2\4.0.9\txw2-4.0.9.jar;C:\Users\Betacom\.m2\repository\com\sun\istack\istack-commons-runtime\4.1.2\istack-commons-runtime-4.1.2.jar;C:\Users\Betacom\.m2\repository\jakarta\inject\jakarta.inject-api\2.0.1\jakarta.inject-api-2.0.1.jar;C:\Users\Betacom\.m2\repository\org\springframework\spring-orm\7.0.10\spring-orm-7.0.10.jar;C:\Users\Betacom\.m2\repository\org\springframework\data\spring-data-jpa\4.1.2\spring-data-jpa-4.1.2.jar;C:\Users\Betacom\.m2\repository\org\springframework\spring-tx\7.0.10\spring-tx-7.0.10.jar;C:\Users\Betacom\.m2\repository\org\antlr\antlr4-runtime\4.13.2\antlr4-runtime-4.13.2.jar;C:\Users\Betacom\.m2\repository\org\springframework\spring-aspects\7.0.10\spring-aspects-7.0.10.jar;C:\Users\Betacom\.m2\repository\org\aspectj\aspectjweaver\1.9.25.1\aspectjweaver-1.9.25.1.jar;C:\Users\Betacom\.m2\repository\org\springframework\boot\spring-boot-jdbc\4.1.2\spring-boot-jdbc-4.1.2.jar;C:\Users\Betacom\.m2\repository\org\springframework\boot\spring-boot-sql\4.1.2\spring-boot-sql-4.1.2.jar;C:\Users\Betacom\.m2\repository\org\springframework\boot\spring-boot-transaction\4.1.2\spring-boot-transaction-4.1.2.jar;C:\Users\Betacom\.m2\repository\org\springframework\spring-jdbc\7.0.10\spring-jdbc-7.0.10.jar;C:\Users\Betacom\.m2\repository\org\springframework\boot\spring-boot-devtools\4.1.2\spring-boot-devtools-4.1.2.jar;C:\Users\Betacom\.m2\repository\org\springframework\boot\spring-boot\4.1.2\spring-boot-4.1.2.jar;C:\Users\Betacom\.m2\repository\org\springframework\spring-context\7.0.10\spring-context-7.0.10.jar;C:\Users\Betacom\.m2\repository\org\springframework\boot\spring-boot-autoconfigure\4.1.2\spring-boot-autoconfigure-4.1.2.jar;C:\Users\Betacom\.m2\repository\com\mysql\mysql-connector-j\9.7.0\mysql-connector-j-9.7.0.jar;C:\Users\Betacom\.m2\repository\org\projectlombok\lombok\1.18.48\lombok-1.18.48.jar;C:\Users\Betacom\.m2\repository\org\springframework\boot\spring-boot-starter-validation\4.1.2\spring-boot-starter-validation-4.1.2.jar;C:\Users\Betacom\.m2\repository\org\springframework\boot\spring-boot-validation\4.1.2\spring-boot-validation-4.1.2.jar;C:\Users\Betacom\.m2\repository\org\apache\tomcat\embed\tomcat-embed-el\11.0.27\tomcat-embed-el-11.0.27.jar;C:\Users\Betacom\.m2\repository\org\hibernate\validator\hibernate-validator\9.1.5.Final\hibernate-validator-9.1.5.Final.jar;C:\Users\Betacom\.m2\repository\jakarta\validation\jakarta.validation-api\3.1.1\jakarta.validation-api-3.1.1.jar;C:\Users\Betacom\.m2\repository\org\jboss\logging\jboss-logging\3.6.3.Final\jboss-logging-3.6.3.Final.jar;C:\Users\Betacom\.m2\repository\com\fasterxml\classmate\1.7.3\classmate-1.7.3.jar;C:\Users\Betacom\.m2\repository\com\h2database\h2\2.4.240\h2-2.4.240.jar;C:\Users\Betacom\.m2\repository\org\springframework\boot\spring-boot-starter-validation-test\4.1.2\spring-boot-starter-validation-test-4.1.2.jar;C:\Users\Betacom\.m2\repository\org\springdoc\springdoc-openapi-starter-webmvc-ui\3.2.0\springdoc-openapi-starter-webmvc-ui-3.2.0.jar;C:\Users\Betacom\.m2\repository\org\springdoc\springdoc-openapi-starter-webmvc-api\3.2.0\springdoc-openapi-starter-webmvc-api-3.2.0.jar;C:\Users\Betacom\.m2\repository\org\springdoc\springdoc-openapi-starter-common\3.2.0\springdoc-openapi-starter-common-3.2.0.jar;C:\Users\Betacom\.m2\repository\io\swagger\core\v3\swagger-core-jakarta\2.2.55\swagger-core-jakarta-2.2.55.jar;C:\Users\Betacom\.m2\repository\org\apache\commons\commons-lang3\3.20.0\commons-lang3-3.20.0.jar;C:\Users\Betacom\.m2\repository\io\swagger\core\v3\swagger-annotations-jakarta\2.2.55\swagger-annotations-jakarta-2.2.55.jar;C:\Users\Betacom\.m2\repository\io\swagger\core\v3\swagger-models-jakarta\2.2.55\swagger-models-jakarta-2.2.55.jar;C:\Users\Betacom\.m2\repository\com\fasterxml\jackson\core\jackson-databind\2.21.7\jackson-databind-2.21.7.jar;C:\Users\Betacom\.m2\repository\com\fasterxml\jackson\core\jackson-core\2.21.7\jackson-core-2.21.7.jar;C:\Users\Betacom\.m2\repository\com\fasterxml\jackson\dataformat\jackson-dataformat-yaml\2.21.7\jackson-dataformat-yaml-2.21.7.jar;C:\Users\Betacom\.m2\repository\com\fasterxml\jackson\datatype\jackson-datatype-jsr310\2.21.7\jackson-datatype-jsr310-2.21.7.jar;C:\Users\Betacom\.m2\repository\org\webjars\swagger-ui\5.34.0\swagger-ui-5.34.0.jar;C:\Users\Betacom\.m2\repository\org\webjars\webjars-locator-lite\1.1.5\webjars-locator-lite-1.1.5.jar;C:\Users\Betacom\.m2\repository\org\jspecify\jspecify\1.0.1\jspecify-1.0.1.jar;C:\Users\Betacom\.m2\repository\org\springframework\boot\spring-boot-starter-data-jpa-test\4.1.2\spring-boot-starter-data-jpa-test-4.1.2.jar;C:\Users\Betacom\.m2\repository\org\springframework\boot\spring-boot-starter-jdbc-test\4.1.2\spring-boot-starter-jdbc-test-4.1.2.jar;C:\Users\Betacom\.m2\repository\org\springframework\boot\spring-boot-jdbc-test\4.1.2\spring-boot-jdbc-test-4.1.2.jar;C:\Users\Betacom\.m2\repository\org\springframework\boot\spring-boot-data-jpa-test\4.1.2\spring-boot-data-jpa-test-4.1.2.jar;C:\Users\Betacom\.m2\repository\org\springframework\boot\spring-boot-jpa-test\4.1.2\spring-boot-jpa-test-4.1.2.jar;C:\Users\Betacom\.m2\repository\org\junit\platform\junit-platform-suite\6.0.3\junit-platform-suite-6.0.3.jar;C:\Users\Betacom\.m2\repository\org\junit\platform\junit-platform-suite-api\6.0.3\junit-platform-suite-api-6.0.3.jar;C:\Users\Betacom\.m2\repository\org\junit\platform\junit-platform-commons\6.0.3\junit-platform-commons-6.0.3.jar;C:\Users\Betacom\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\Betacom\.m2\repository\org\junit\platform\junit-platform-suite-engine\6.0.3\junit-platform-suite-engine-6.0.3.jar;C:\Users\Betacom\.m2\repository\org\junit\platform\junit-platform-engine\6.0.3\junit-platform-engine-6.0.3.jar;C:\Users\Betacom\.m2\repository\org\opentest4j\opentest4j\1.3.0\opentest4j-1.3.0.jar;C:\Users\Betacom\.m2\repository\org\junit\platform\junit-platform-launcher\6.0.3\junit-platform-launcher-6.0.3.jar;"/>
+    <property name="java.vm.vendor" value="Eclipse Adoptium"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="user.variant" value=""/>
+    <property name="java.vendor.url" value="https://adoptium.net/"/>
+    <property name="user.timezone" value="Europe/Rome"/>
+    <property name="org.jboss.logging.provider" value="slf4j"/>
+    <property name="os.name" value="Windows 11"/>
+    <property name="java.vm.specification.version" value="25"/>
+    <property name="APPLICATION_NAME" value="projectJPA"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="user.country" value="IT"/>
+    <property name="sun.boot.library.path" value="C:\Users\Betacom\.p2\pool\plugins\org.eclipse.justj.openjdk.hotspot.jre.full.win32.x86_64_25.0.4.v20260826-0822\jre\bin"/>
+    <property name="sun.java.command" value="C:\Users\Betacom\AppData\Local\Temp\surefire9254375079619351508\surefirebooter-20261110123055653_3.jar C:\Users\Betacom\AppData\Local\Temp\surefire9254375079619351508 2026-11-10T12-30-55_456-jvmRun1 surefire-20261110123055653_1tmp surefire_0-20261110123055653_2tmp"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="surefire.test.class.path" value="C:\Users\Betacom\eclipse-workspace\projectJPA\projectJPA_09_2026\target\test-classes;C:\Users\Betacom\eclipse-workspace\projectJPA\projectJPA_09_2026\target\classes;C:\Users\Betacom\.m2\repository\org\springframework\boot\spring-boot-starter-webmvc\4.1.2\spring-boot-starter-webmvc-4.1.2.jar;C:\Users\Betacom\.m2\repository\org\springframework\boot\spring-boot-starter\4.1.2\spring-boot-starter-4.1.2.jar;C:\Users\Betacom\.m2\repository\org\springframework\boot\spring-boot-starter-logging\4.1.2\spring-boot-starter-logging-4.1.2.jar;C:\Users\Betacom\.m2\repository\ch\qos\logback\logback-classic\1.5.38\logback-classic-1.5.38.jar;C:\Users\Betacom\.m2\repository\ch\qos\logback\logback-core\1.5.38\logback-core-1.5.38.jar;C:\Users\Betacom\.m2\repository\org\apache\logging\log4j\log4j-to-slf4j\2.25.5\log4j-to-slf4j-2.25.5.jar;C:\Users\Betacom\.m2\repository\org\apache\logging\log4j\log4j-api\2.25.5\log4j-api-2.25.5.jar;C:\Users\Betacom\.m2\repository\org\slf4j\jul-to-slf4j\2.0.20\jul-to-slf4j-2.0.20.jar;C:\Users\Betacom\.m2\repository\jakarta\annotation\jakarta.annotation-api\3.0.0\jakarta.annotation-api-3.0.0.jar;C:\Users\Betacom\.m2\repository\org\yaml\snakeyaml\2.6\snakeyaml-2.6.jar;C:\Users\Betacom\.m2\repository\org\springframework\boot\spring-boot-starter-jackson\4.1.2\spring-boot-starter-jackson-4.1.2.jar;C:\Users\Betacom\.m2\repository\org\springframework\boot\spring-boot-jackson\4.1.2\spring-boot-jackson-4.1.2.jar;C:\Users\Betacom\.m2\repository\tools\jackson\core\jackson-databind\3.1.7\jackson-databind-3.1.7.jar;C:\Users\Betacom\.m2\repository\com\fasterxml\jackson\core\jackson-annotations\2.21\jackson-annotations-2.21.jar;C:\Users\Betacom\.m2\repository\tools\jackson\core\jackson-core\3.1.7\jackson-core-3.1.7.jar;C:\Users\Betacom\.m2\repository\org\springframework\boot\spring-boot-starter-tomcat\4.1.2\spring-boot-starter-tomcat-4.1.2.jar;C:\Users\Betacom\.m2\repository\org\springframework\boot\spring-boot-starter-tomcat-runtime\4.1.2\spring-boot-starter-tomcat-runtime-4.1.2.jar;C:\Users\Betacom\.m2\repository\org\apache\tomcat\embed\tomcat-embed-core\11.0.27\tomcat-embed-core-11.0.27.jar;C:\Users\Betacom\.m2\repository\org\apache\tomcat\embed\tomcat-embed-websocket\11.0.27\tomcat-embed-websocket-11.0.27.jar;C:\Users\Betacom\.m2\repository\org\springframework\boot\spring-boot-tomcat\4.1.2\spring-boot-tomcat-4.1.2.jar;C:\Users\Betacom\.m2\repository\org\springframework\boot\spring-boot-http-converter\4.1.2\spring-boot-http-converter-4.1.2.jar;C:\Users\Betacom\.m2\repository\org\springframework\spring-web\7.0.10\spring-web-7.0.10.jar;C:\Users\Betacom\.m2\repository\org\springframework\spring-beans\7.0.10\spring-beans-7.0.10.jar;C:\Users\Betacom\.m2\repository\io\micrometer\micrometer-observation\1.17.2\micrometer-observation-1.17.2.jar;C:\Users\Betacom\.m2\repository\io\micrometer\micrometer-commons\1.17.2\micrometer-commons-1.17.2.jar;C:\Users\Betacom\.m2\repository\org\springframework\boot\spring-boot-webmvc\4.1.2\spring-boot-webmvc-4.1.2.jar;C:\Users\Betacom\.m2\repository\org\springframework\boot\spring-boot-servlet\4.1.2\spring-boot-servlet-4.1.2.jar;C:\Users\Betacom\.m2\repository\org\springframework\spring-webmvc\7.0.10\spring-webmvc-7.0.10.jar;C:\Users\Betacom\.m2\repository\org\springframework\spring-aop\7.0.10\spring-aop-7.0.10.jar;C:\Users\Betacom\.m2\repository\org\springframework\spring-expression\7.0.10\spring-expression-7.0.10.jar;C:\Users\Betacom\.m2\repository\org\springframework\boot\spring-boot-starter-webmvc-test\4.1.2\spring-boot-starter-webmvc-test-4.1.2.jar;C:\Users\Betacom\.m2\repository\org\springframework\boot\spring-boot-starter-jackson-test\4.1.2\spring-boot-starter-jackson-test-4.1.2.jar;C:\Users\Betacom\.m2\repository\org\springframework\boot\spring-boot-starter-test\4.1.2\spring-boot-starter-test-4.1.2.jar;C:\Users\Betacom\.m2\repository\org\springframework\boot\spring-boot-test\4.1.2\spring-boot-test-4.1.2.jar;C:\Users\Betacom\.m2\repository\org\springframework\boot\spring-boot-test-autoconfigure\4.1.2\spring-boot-test-autoconfigure-4.1.2.jar;C:\Users\Betacom\.m2\repository\com\jayway\jsonpath\json-path\2.10.0\json-path-2.10.0.jar;C:\Users\Betacom\.m2\repository\org\slf4j\slf4j-api\2.0.20\slf4j-api-2.0.20.jar;C:\Users\Betacom\.m2\repository\jakarta\xml\bind\jakarta.xml.bind-api\4.0.5\jakarta.xml.bind-api-4.0.5.jar;C:\Users\Betacom\.m2\repository\jakarta\activation\jakarta.activation-api\2.1.4\jakarta.activation-api-2.1.4.jar;C:\Users\Betacom\.m2\repository\net\minidev\json-smart\2.6.0\json-smart-2.6.0.jar;C:\Users\Betacom\.m2\repository\net\minidev\accessors-smart\2.6.0\accessors-smart-2.6.0.jar;C:\Users\Betacom\.m2\repository\org\ow2\asm\asm\9.7.1\asm-9.7.1.jar;C:\Users\Betacom\.m2\repository\org\assertj\assertj-core\3.27.7\assertj-core-3.27.7.jar;C:\Users\Betacom\.m2\repository\net\bytebuddy\byte-buddy\1.18.15\byte-buddy-1.18.15.jar;C:\Users\Betacom\.m2\repository\org\awaitility\awaitility\4.3.0\awaitility-4.3.0.jar;C:\Users\Betacom\.m2\repository\org\hamcrest\hamcrest\3.0\hamcrest-3.0.jar;C:\Users\Betacom\.m2\repository\org\junit\jupiter\junit-jupiter\6.0.3\junit-jupiter-6.0.3.jar;C:\Users\Betacom\.m2\repository\org\junit\jupiter\junit-jupiter-api\6.0.3\junit-jupiter-api-6.0.3.jar;C:\Users\Betacom\.m2\repository\org\junit\jupiter\junit-jupiter-params\6.0.3\junit-jupiter-params-6.0.3.jar;C:\Users\Betacom\.m2\repository\org\junit\jupiter\junit-jupiter-engine\6.0.3\junit-jupiter-engine-6.0.3.jar;C:\Users\Betacom\.m2\repository\org\mockito\mockito-core\5.23.0\mockito-core-5.23.0.jar;C:\Users\Betacom\.m2\repository\net\bytebuddy\byte-buddy-agent\1.18.15\byte-buddy-agent-1.18.15.jar;C:\Users\Betacom\.m2\repository\org\objenesis\objenesis\3.3\objenesis-3.3.jar;C:\Users\Betacom\.m2\repository\org\mockito\mockito-junit-jupiter\5.23.0\mockito-junit-jupiter-5.23.0.jar;C:\Users\Betacom\.m2\repository\org\skyscreamer\jsonassert\1.5.3\jsonassert-1.5.3.jar;C:\Users\Betacom\.m2\repository\com\vaadin\external\google\android-json\0.0.20131108.vaadin1\android-json-0.0.20131108.vaadin1.jar;C:\Users\Betacom\.m2\repository\org\springframework\spring-core\7.0.10\spring-core-7.0.10.jar;C:\Users\Betacom\.m2\repository\commons-logging\commons-logging\1.3.6\commons-logging-1.3.6.jar;C:\Users\Betacom\.m2\repository\org\springframework\spring-test\7.0.10\spring-test-7.0.10.jar;C:\Users\Betacom\.m2\repository\org\xmlunit\xmlunit-core\2.11.0\xmlunit-core-2.11.0.jar;C:\Users\Betacom\.m2\repository\org\springframework\boot\spring-boot-webmvc-test\4.1.2\spring-boot-webmvc-test-4.1.2.jar;C:\Users\Betacom\.m2\repository\org\springframework\boot\spring-boot-web-server\4.1.2\spring-boot-web-server-4.1.2.jar;C:\Users\Betacom\.m2\repository\org\springframework\boot\spring-boot-resttestclient\4.1.2\spring-boot-resttestclient-4.1.2.jar;C:\Users\Betacom\.m2\repository\org\springframework\boot\spring-boot-starter-data-jpa\4.1.2\spring-boot-starter-data-jpa-4.1.2.jar;C:\Users\Betacom\.m2\repository\org\springframework\boot\spring-boot-starter-jdbc\4.1.2\spring-boot-starter-jdbc-4.1.2.jar;C:\Users\Betacom\.m2\repository\com\zaxxer\HikariCP\7.0.2\HikariCP-7.0.2.jar;C:\Users\Betacom\.m2\repository\org\springframework\boot\spring-boot-data-jpa\4.1.2\spring-boot-data-jpa-4.1.2.jar;C:\Users\Betacom\.m2\repository\org\springframework\boot\spring-boot-data-commons\4.1.2\spring-boot-data-commons-4.1.2.jar;C:\Users\Betacom\.m2\repository\org\springframework\boot\spring-boot-persistence\4.1.2\spring-boot-persistence-4.1.2.jar;C:\Users\Betacom\.m2\repository\org\springframework\data\spring-data-commons\4.1.2\spring-data-commons-4.1.2.jar;C:\Users\Betacom\.m2\repository\org\springframework\boot\spring-boot-hibernate\4.1.2\spring-boot-hibernate-4.1.2.jar;C:\Users\Betacom\.m2\repository\org\springframework\boot\spring-boot-jpa\4.1.2\spring-boot-jpa-4.1.2.jar;C:\Users\Betacom\.m2\repository\jakarta\persistence\jakarta.persistence-api\3.2.0\jakarta.persistence-api-3.2.0.jar;C:\Users\Betacom\.m2\repository\org\hibernate\orm\hibernate-core\7.4.13.Final\hibernate-core-7.4.13.Final.jar;C:\Users\Betacom\.m2\repository\jakarta\transaction\jakarta.transaction-api\2.0.1\jakarta.transaction-api-2.0.1.jar;C:\Users\Betacom\.m2\repository\org\hibernate\models\hibernate-models\1.1.2\hibernate-models-1.1.2.jar;C:\Users\Betacom\.m2\repository\org\glassfish\jaxb\jaxb-runtime\4.0.9\jaxb-runtime-4.0.9.jar;C:\Users\Betacom\.m2\repository\org\glassfish\jaxb\jaxb-core\4.0.9\jaxb-core-4.0.9.jar;C:\Users\Betacom\.m2\repository\org\eclipse\angus\angus-activation\2.0.3\angus-activation-2.0.3.jar;C:\Users\Betacom\.m2\repository\org\glassfish\jaxb\txw2\4.0.9\txw2-4.0.9.jar;C:\Users\Betacom\.m2\repository\com\sun\istack\istack-commons-runtime\4.1.2\istack-commons-runtime-4.1.2.jar;C:\Users\Betacom\.m2\repository\jakarta\inject\jakarta.inject-api\2.0.1\jakarta.inject-api-2.0.1.jar;C:\Users\Betacom\.m2\repository\org\springframework\spring-orm\7.0.10\spring-orm-7.0.10.jar;C:\Users\Betacom\.m2\repository\org\springframework\data\spring-data-jpa\4.1.2\spring-data-jpa-4.1.2.jar;C:\Users\Betacom\.m2\repository\org\springframework\spring-tx\7.0.10\spring-tx-7.0.10.jar;C:\Users\Betacom\.m2\repository\org\antlr\antlr4-runtime\4.13.2\antlr4-runtime-4.13.2.jar;C:\Users\Betacom\.m2\repository\org\springframework\spring-aspects\7.0.10\spring-aspects-7.0.10.jar;C:\Users\Betacom\.m2\repository\org\aspectj\aspectjweaver\1.9.25.1\aspectjweaver-1.9.25.1.jar;C:\Users\Betacom\.m2\repository\org\springframework\boot\spring-boot-jdbc\4.1.2\spring-boot-jdbc-4.1.2.jar;C:\Users\Betacom\.m2\repository\org\springframework\boot\spring-boot-sql\4.1.2\spring-boot-sql-4.1.2.jar;C:\Users\Betacom\.m2\repository\org\springframework\boot\spring-boot-transaction\4.1.2\spring-boot-transaction-4.1.2.jar;C:\Users\Betacom\.m2\repository\org\springframework\spring-jdbc\7.0.10\spring-jdbc-7.0.10.jar;C:\Users\Betacom\.m2\repository\org\springframework\boot\spring-boot-devtools\4.1.2\spring-boot-devtools-4.1.2.jar;C:\Users\Betacom\.m2\repository\org\springframework\boot\spring-boot\4.1.2\spring-boot-4.1.2.jar;C:\Users\Betacom\.m2\repository\org\springframework\spring-context\7.0.10\spring-context-7.0.10.jar;C:\Users\Betacom\.m2\repository\org\springframework\boot\spring-boot-autoconfigure\4.1.2\spring-boot-autoconfigure-4.1.2.jar;C:\Users\Betacom\.m2\repository\com\mysql\mysql-connector-j\9.7.0\mysql-connector-j-9.7.0.jar;C:\Users\Betacom\.m2\repository\org\projectlombok\lombok\1.18.48\lombok-1.18.48.jar;C:\Users\Betacom\.m2\repository\org\springframework\boot\spring-boot-starter-validation\4.1.2\spring-boot-starter-validation-4.1.2.jar;C:\Users\Betacom\.m2\repository\org\springframework\boot\spring-boot-validation\4.1.2\spring-boot-validation-4.1.2.jar;C:\Users\Betacom\.m2\repository\org\apache\tomcat\embed\tomcat-embed-el\11.0.27\tomcat-embed-el-11.0.27.jar;C:\Users\Betacom\.m2\repository\org\hibernate\validator\hibernate-validator\9.1.5.Final\hibernate-validator-9.1.5.Final.jar;C:\Users\Betacom\.m2\repository\jakarta\validation\jakarta.validation-api\3.1.1\jakarta.validation-api-3.1.1.jar;C:\Users\Betacom\.m2\repository\org\jboss\logging\jboss-logging\3.6.3.Final\jboss-logging-3.6.3.Final.jar;C:\Users\Betacom\.m2\repository\com\fasterxml\classmate\1.7.3\classmate-1.7.3.jar;C:\Users\Betacom\.m2\repository\com\h2database\h2\2.4.240\h2-2.4.240.jar;C:\Users\Betacom\.m2\repository\org\springframework\boot\spring-boot-starter-validation-test\4.1.2\spring-boot-starter-validation-test-4.1.2.jar;C:\Users\Betacom\.m2\repository\org\springdoc\springdoc-openapi-starter-webmvc-ui\3.2.0\springdoc-openapi-starter-webmvc-ui-3.2.0.jar;C:\Users\Betacom\.m2\repository\org\springdoc\springdoc-openapi-starter-webmvc-api\3.2.0\springdoc-openapi-starter-webmvc-api-3.2.0.jar;C:\Users\Betacom\.m2\repository\org\springdoc\springdoc-openapi-starter-common\3.2.0\springdoc-openapi-starter-common-3.2.0.jar;C:\Users\Betacom\.m2\repository\io\swagger\core\v3\swagger-core-jakarta\2.2.55\swagger-core-jakarta-2.2.55.jar;C:\Users\Betacom\.m2\repository\org\apache\commons\commons-lang3\3.20.0\commons-lang3-3.20.0.jar;C:\Users\Betacom\.m2\repository\io\swagger\core\v3\swagger-annotations-jakarta\2.2.55\swagger-annotations-jakarta-2.2.55.jar;C:\Users\Betacom\.m2\repository\io\swagger\core\v3\swagger-models-jakarta\2.2.55\swagger-models-jakarta-2.2.55.jar;C:\Users\Betacom\.m2\repository\com\fasterxml\jackson\core\jackson-databind\2.21.7\jackson-databind-2.21.7.jar;C:\Users\Betacom\.m2\repository\com\fasterxml\jackson\core\jackson-core\2.21.7\jackson-core-2.21.7.jar;C:\Users\Betacom\.m2\repository\com\fasterxml\jackson\dataformat\jackson-dataformat-yaml\2.21.7\jackson-dataformat-yaml-2.21.7.jar;C:\Users\Betacom\.m2\repository\com\fasterxml\jackson\datatype\jackson-datatype-jsr310\2.21.7\jackson-datatype-jsr310-2.21.7.jar;C:\Users\Betacom\.m2\repository\org\webjars\swagger-ui\5.34.0\swagger-ui-5.34.0.jar;C:\Users\Betacom\.m2\repository\org\webjars\webjars-locator-lite\1.1.5\webjars-locator-lite-1.1.5.jar;C:\Users\Betacom\.m2\repository\org\jspecify\jspecify\1.0.1\jspecify-1.0.1.jar;C:\Users\Betacom\.m2\repository\org\springframework\boot\spring-boot-starter-data-jpa-test\4.1.2\spring-boot-starter-data-jpa-test-4.1.2.jar;C:\Users\Betacom\.m2\repository\org\springframework\boot\spring-boot-starter-jdbc-test\4.1.2\spring-boot-starter-jdbc-test-4.1.2.jar;C:\Users\Betacom\.m2\repository\org\springframework\boot\spring-boot-jdbc-test\4.1.2\spring-boot-jdbc-test-4.1.2.jar;C:\Users\Betacom\.m2\repository\org\springframework\boot\spring-boot-data-jpa-test\4.1.2\spring-boot-data-jpa-test-4.1.2.jar;C:\Users\Betacom\.m2\repository\org\springframework\boot\spring-boot-jpa-test\4.1.2\spring-boot-jpa-test-4.1.2.jar;C:\Users\Betacom\.m2\repository\org\junit\platform\junit-platform-suite\6.0.3\junit-platform-suite-6.0.3.jar;C:\Users\Betacom\.m2\repository\org\junit\platform\junit-platform-suite-api\6.0.3\junit-platform-suite-api-6.0.3.jar;C:\Users\Betacom\.m2\repository\org\junit\platform\junit-platform-commons\6.0.3\junit-platform-commons-6.0.3.jar;C:\Users\Betacom\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\Betacom\.m2\repository\org\junit\platform\junit-platform-suite-engine\6.0.3\junit-platform-suite-engine-6.0.3.jar;C:\Users\Betacom\.m2\repository\org\junit\platform\junit-platform-engine\6.0.3\junit-platform-engine-6.0.3.jar;C:\Users\Betacom\.m2\repository\org\opentest4j\opentest4j\1.3.0\opentest4j-1.3.0.jar;C:\Users\Betacom\.m2\repository\org\junit\platform\junit-platform-launcher\6.0.3\junit-platform-launcher-6.0.3.jar;"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="C:\Users\Betacom"/>
+    <property name="user.language" value="it"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.version.date" value="2026-08-18"/>
+    <property name="java.home" value="C:\Users\Betacom\.p2\pool\plugins\org.eclipse.justj.openjdk.hotspot.jre.full.win32.x86_64_25.0.4.v20260826-0822\jre"/>
+    <property name="file.separator" value="\"/>
+    <property name="basedir" value="C:\Users\Betacom\eclipse-workspace\projectJPA\projectJPA_09_2026"/>
+    <property name="style.color" value="always"/>
+    <property name="java.vm.compressedOopsMode" value="32-bit"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="FILE_LOG_CHARSET" value="UTF-8"/>
+    <property name="java.awt.headless" value="true"/>
+    <property name="surefire.real.class.path" value="C:\Users\Betacom\AppData\Local\Temp\surefire9254375079619351508\surefirebooter-20261110123055653_3.jar"/>
+    <property name="user.script" value=""/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="java.runtime.version" value="25.0.4.1+1-LTS"/>
+    <property name="user.name" value="Betacom"/>
+    <property name="stdout.encoding" value="Cp1252"/>
+    <property name="path.separator" value=";"/>
+    <property name="os.version" value="10.0"/>
+    <property name="java.runtime.name" value="OpenJDK Runtime Environment"/>
+    <property name="file.encoding" value="UTF-8"/>
+    <property name="java.vm.name" value="OpenJDK 64-Bit Server VM"/>
+    <property name="java.vendor.version" value="Temurin-25.0.4.1+1"/>
+    <property name="localRepository" value="C:\Users\Betacom\.m2\repository"/>
+    <property name="java.vendor.url.bug" value="https://github.com/adoptium/adoptium-support/issues"/>
+    <property name="java.io.tmpdir" value="C:\Users\Betacom\AppData\Local\Temp\"/>
+    <property name="com.zaxxer.hikari.pool_number" value="2"/>
+    <property name="java.version" value="25.0.4.1"/>
+    <property name="user.dir" value="C:\Users\Betacom\eclipse-workspace\projectJPA\projectJPA_09_2026"/>
+    <property name="os.arch" value="amd64"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="PID" value="17196"/>
+    <property name="sun.os.patch.level" value=""/>
+    <property name="CONSOLE_LOG_CHARSET" value="UTF-8"/>
+    <property name="native.encoding" value="Cp1252"/>
+    <property name="java.library.path" value="C:\Users\Betacom\.p2\pool\plugins\org.eclipse.justj.openjdk.hotspot.jre.full.win32.x86_64_25.0.4.v20260826-0822\jre\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:/Users/Betacom/.p2/pool/plugins/org.eclipse.justj.openjdk.hotspot.jre.full.win32.x86_64_25.0.4.v20260826-0822/jre/bin/server;C:/Users/Betacom/.p2/pool/plugins/org.eclipse.justj.openjdk.hotspot.jre.full.win32.x86_64_25.0.4.v20260826-0822/jre/bin;C:\Program Files\Common Files\Oracle\Java\javapath;C:\Program Files (x86)\Common Files\Oracle\Java\java8path;C:\Program Files (x86)\Common Files\Oracle\Java\javapath;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\Git\cmd;C:\Program Files\WSL\;C:\Users\Betacom\AppData\Local\Microsoft\WindowsApps;C:\Users\Betacom\AppData\Local\Programs\DockerDesktop\resources\bin;C:\Users\Betacom\AppData\Local\GitHubDesktop\bin;C:\Users\Betacom\Desktop;;."/>
+    <property name="java.vm.info" value="mixed mode, sharing"/>
+    <property name="stderr.encoding" value="Cp1252"/>
+    <property name="java.vendor" value="Eclipse Adoptium"/>
+    <property name="java.vm.version" value="25.0.4.1+1-LTS"/>
+    <property name="stdin.encoding" value="Cp1252"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
+    <property name="java.class.version" value="69.0"/>
+    <property name="CONSOLE_LOG_PATTERN" value="%d{&quot;yyyy/MM/dd HH:mm:ss,SSS&quot;} [%p] [%t] %M\(%F:%L\) - %msg%n "/>
+    <property name="LOGGED_APPLICATION_NAME" value="[projectJPA] "/>
+  </properties>
+  <testcase name="createSocioTest" classname="com.betacom.jpa.socio.SocioServiceTest" time="1.064">
+    <system-out><![CDATA[12:30:58.037 [main] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [com.betacom.jpa.socio.SocioServiceTest]: SocioServiceTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+12:30:58.270 [main] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration com.betacom.jpa.ProjectJpaApplication for test class com.betacom.jpa.socio.SocioServiceTest
+12:30:58.449 [main] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [com.betacom.jpa.socio.SocioServiceTest]: SocioServiceTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+12:30:58.452 [main] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration com.betacom.jpa.ProjectJpaApplication for test class com.betacom.jpa.socio.SocioServiceTest
+12:30:58.672 [main] INFO org.springframework.boot.devtools.restart.RestartApplicationListener -- Restart disabled due to context in which it is running
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v4.1.2)
+
+2026/11/10 12:30:59,224 [INFO] [main] logStarting(StartupInfoLogger.java:42) - Starting SocioServiceTest using Java 25.0.4.1 with PID 17196 (started by Betacom in C:\Users\Betacom\eclipse-workspace\projectJPA\projectJPA_09_2026)
+ 2026/11/10 12:30:59,228 [DEBUG] [main] logStarting(StartupInfoLogger.java:43) - Running with Spring Boot v4.1.2, Spring v7.0.10
+ 2026/11/10 12:30:59,229 [INFO] [main] logStartupProfileInfo(SpringApplication.java:640) - No active profile set, falling back to 1 default profile: "default"
+ 2026/11/10 12:31:00,872 [INFO] [main] registerRepositoriesIn(RepositoryConfigurationDelegate.java:145) - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+ 2026/11/10 12:31:01,022 [INFO] [main] registerRepositoriesIn(RepositoryConfigurationDelegate.java:213) - Finished Spring Data repository scanning in 126 ms. Found 5 JPA repository interfaces.
+ 2026/11/10 12:31:02,007 [INFO] [main] logPersistenceUnitInformation(LogHelper.java:102) - HHH008540: Processing PersistenceUnitInfo [name: default]
+ 2026/11/10 12:31:02,206 [INFO] [main] logVersion(Version.java:41) - HHH000001: Hibernate ORM core version 7.4.13.Final
+ 2026/11/10 12:31:03,477 [INFO] [main] addTransformer(SpringPersistenceUnitInfo.java:130) - No LoadTimeWeaver setup: ignoring JPA class transformer
+ 2026/11/10 12:31:03,561 [INFO] [main] getConnection(HikariDataSource.java:109) - HikariPool-1 - Starting...
+ 2026/11/10 12:31:03,933 [INFO] [main] checkFailFast(HikariPool.java:580) - HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:dbJPA user=SA
+ 2026/11/10 12:31:03,935 [INFO] [main] getConnection(HikariDataSource.java:122) - HikariPool-1 - Start completed.
+ 2026/11/10 12:31:04,025 [INFO] [main] logConnectionInfo(JdbcEnvironmentInitiator.java:179) - HHH10001005: Database info:
+	Database JDBC URL [jdbc:h2:mem:dbJPA]
+	Database driver: H2 JDBC Driver
+	Database dialect: H2Dialect
+	Database version: 2.4.240
+	Default catalog/schema: DBJPA/PUBLIC
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: 100
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+ 2026/11/10 12:31:04,601 [WARN] [main] checkCompositeIdentifier(RootClass.java:352) - HHH000038: Composite id class does not override equals(): com.betacom.jpa.models.MessaggiID
+ 2026/11/10 12:31:05,626 [INFO] [main] initiateService(JtaPlatformInitiator.java:53) - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+ 2026/11/10 12:31:05,781 [INFO] [main] buildNativeEntityManagerFactory(AbstractEntityManagerFactoryBean.java:464) - Initialized JPA EntityManagerFactory for persistence unit 'default'
+ 2026/11/10 12:31:06,036 [INFO] [main] <clinit>(QueryEnhancerFactories.java:48) - Hibernate is in classpath; If applicable, HQL parser will be used.
+ 2026/11/10 12:31:08,221 [WARN] [main] openEntityManagerInViewInterceptor(JpaBaseConfiguration.java:250) - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+ 2026/11/10 12:31:09,294 [INFO] [main] logStarted(StartupInfoLogger.java:48) - Started SocioServiceTest in 10.661 seconds (process running for 13.365)
+ 2026/11/10 12:31:09,867 [DEBUG] [main] createSocioTest(SocioServiceTest.java:32) - Create-list Socio
+ 2026/11/10 12:31:09,880 [DEBUG] [main] create(SocioImpl.java:31) - create ()
+ 2026/11/10 12:31:10,163 [DEBUG] [main] list(SocioImpl.java:75) - list :null / null / null / null
+ 2026/11/10 12:31:10,351 [DEBUG] [main] create(SocioImpl.java:31) - create ()
+ 2026/11/10 12:31:10,355 [DEBUG] [main] list(SocioImpl.java:75) - list :null / null / null / null
+ ]]></system-out>
+    <system-err><![CDATA[Mockito is currently self-attaching to enable the inline-mock-maker. This will no longer work in future releases of the JDK. Please add Mockito as an agent to your build as described in Mockito's documentation: https://javadoc.io/doc/org.mockito/mockito-core/latest/org.mockito/org/mockito/Mockito.html#0.3
+WARNING: A Java agent has been loaded dynamically (C:\Users\Betacom\.m2\repository\net\bytebuddy\byte-buddy-agent\1.18.15\byte-buddy-agent-1.18.15.jar)
+WARNING: If a serviceability tool is in use, please run with -XX:+EnableDynamicAgentLoading to hide this warning
+WARNING: If a serviceability tool is not in use, please run with -Djdk.instrument.traceUsage for more information
+WARNING: Dynamic loading of agents will be disallowed by default in a future release
+]]></system-err>
+  </testcase>
+  <testcase name="createSocioError" classname="com.betacom.jpa.socio.SocioServiceTest" time="0.024">
+    <system-out><![CDATA[2026/11/10 12:31:10,394 [DEBUG] [main] createSocioError(SocioServiceTest.java:72) - createSocioError
+ 2026/11/10 12:31:10,404 [DEBUG] [main] create(SocioImpl.java:31) - create ()
+ ]]></system-out>
+  </testcase>
+  <testcase name="createSocio" classname="com.betacom.jpa.socio.SocioControllerTest" time="0.068">
+    <system-out><![CDATA[2026/11/10 12:31:10,443 [INFO] [main] detectDefaultConfigurationClasses(AnnotationConfigContextLoaderUtils.java:82) - Could not detect default configuration classes for test class [com.betacom.jpa.socio.SocioControllerTest]: SocioControllerTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+ 2026/11/10 12:31:10,469 [INFO] [main] getOrFindConfigurationClasses(SpringBootTestContextBootstrapper.java:199) - Found @SpringBootConfiguration com.betacom.jpa.ProjectJpaApplication for test class com.betacom.jpa.socio.SocioControllerTest
+ 2026/11/10 12:31:10,473 [INFO] [main] detectDefaultConfigurationClasses(AnnotationConfigContextLoaderUtils.java:82) - Could not detect default configuration classes for test class [com.betacom.jpa.socio.SocioControllerTest]: SocioControllerTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+ 2026/11/10 12:31:10,479 [INFO] [main] getOrFindConfigurationClasses(SpringBootTestContextBootstrapper.java:199) - Found @SpringBootConfiguration com.betacom.jpa.ProjectJpaApplication for test class com.betacom.jpa.socio.SocioControllerTest
+ 2026/11/10 12:31:10,502 [INFO] [main] onApplicationStartingEvent(RestartApplicationListener.java:62) - Restart disabled due to context in which it is running
+ 
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v4.1.2)
+
+2026/11/10 12:31:10,575 [INFO] [main] logStarting(StartupInfoLogger.java:42) - Starting SocioControllerTest using Java 25.0.4.1 with PID 17196 (started by Betacom in C:\Users\Betacom\eclipse-workspace\projectJPA\projectJPA_09_2026)
+ 2026/11/10 12:31:10,576 [DEBUG] [main] logStarting(StartupInfoLogger.java:43) - Running with Spring Boot v4.1.2, Spring v7.0.10
+ 2026/11/10 12:31:10,577 [INFO] [main] logStartupProfileInfo(SpringApplication.java:640) - No active profile set, falling back to 1 default profile: "default"
+ 2026/11/10 12:31:11,581 [INFO] [main] registerRepositoriesIn(RepositoryConfigurationDelegate.java:145) - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+ 2026/11/10 12:31:11,723 [INFO] [main] registerRepositoriesIn(RepositoryConfigurationDelegate.java:213) - Finished Spring Data repository scanning in 135 ms. Found 5 JPA repository interfaces.
+ 2026/11/10 12:31:12,076 [INFO] [main] logPersistenceUnitInformation(LogHelper.java:102) - HHH008540: Processing PersistenceUnitInfo [name: default]
+ 2026/11/10 12:31:12,180 [INFO] [main] addTransformer(SpringPersistenceUnitInfo.java:130) - No LoadTimeWeaver setup: ignoring JPA class transformer
+ 2026/11/10 12:31:12,191 [INFO] [main] getConnection(HikariDataSource.java:109) - HikariPool-2 - Starting...
+ 2026/11/10 12:31:12,195 [INFO] [main] checkFailFast(HikariPool.java:580) - HikariPool-2 - Added connection conn10: url=jdbc:h2:mem:dbJPA user=SA
+ 2026/11/10 12:31:12,196 [INFO] [main] getConnection(HikariDataSource.java:122) - HikariPool-2 - Start completed.
+ 2026/11/10 12:31:12,201 [INFO] [main] logConnectionInfo(JdbcEnvironmentInitiator.java:179) - HHH10001005: Database info:
+	Database JDBC URL [jdbc:h2:mem:dbJPA]
+	Database driver: H2 JDBC Driver
+	Database dialect: H2Dialect
+	Database version: 2.4.240
+	Default catalog/schema: DBJPA/PUBLIC
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: 100
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+ 2026/11/10 12:31:12,427 [WARN] [main] checkCompositeIdentifier(RootClass.java:352) - HHH000038: Composite id class does not override equals(): com.betacom.jpa.models.MessaggiID
+ 2026/11/10 12:31:12,482 [INFO] [main] initiateService(JtaPlatformInitiator.java:53) - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+ 2026/11/10 12:31:12,502 [INFO] [main] buildNativeEntityManagerFactory(AbstractEntityManagerFactoryBean.java:464) - Initialized JPA EntityManagerFactory for persistence unit 'default'
+ 2026/11/10 12:31:12,779 [WARN] [main] openEntityManagerInViewInterceptor(JpaBaseConfiguration.java:250) - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+ 2026/11/10 12:31:13,116 [INFO] [main] log(MockServletContext.java:431) - Initializing Spring TestDispatcherServlet ''
+ 2026/11/10 12:31:13,117 [INFO] [main] initServletBean(FrameworkServlet.java:523) - Initializing Servlet ''
+ 2026/11/10 12:31:13,121 [INFO] [main] initServletBean(FrameworkServlet.java:545) - Completed initialization in 2 ms
+ 2026/11/10 12:31:13,154 [INFO] [main] logStarted(StartupInfoLogger.java:48) - Started SocioControllerTest in 2.653 seconds (process running for 17.225)
+ 2026/11/10 12:31:13,174 [DEBUG] [main] create(SocioImpl.java:31) - create ()
+ ]]></system-out>
+  </testcase>
+  <testcase name="getSocio" classname="com.betacom.jpa.socio.SocioControllerTest" time="0.05">
+    <system-out><![CDATA[2026/11/10 12:31:13,240 [DEBUG] [main] getSocio(SocioControllerTest.java:73) - getSocio
+ 2026/11/10 12:31:13,241 [DEBUG] [main] getById(SocioImpl.java:99) - getById 1
+ ]]></system-out>
+  </testcase>
+  <testcase name="getSocioError" classname="com.betacom.jpa.socio.SocioControllerTest" time="0.475">
+    <system-out><![CDATA[2026/11/10 12:31:13,298 [DEBUG] [main] getSocioError(SocioControllerTest.java:83) - getSocioError
+ 2026/11/10 12:31:13,451 [DEBUG] [main] getById(SocioImpl.java:99) - getById 99
+ 2026/11/10 12:31:13,456 [DEBUG] [main] get(MessaggioImpl.java:28) -  get socio-ntfnd
+ ]]></system-out>
+  </testcase>
+  <testcase name="createSocioRest" classname="com.betacom.jpa.socio.SocioControllerTest" time="0.142">
+    <system-out><![CDATA[2026/11/10 12:31:13,772 [DEBUG] [main] createSocioRest(SocioControllerTest.java:94) - createSocioRest
+ 2026/11/10 12:31:13,902 [DEBUG] [main] create(SocioImpl.java:31) - create ()
+ ]]></system-out>
+  </testcase>
+  <testcase name="updateSocioRest" classname="com.betacom.jpa.socio.SocioControllerTest" time="0.047">
+    <system-out><![CDATA[2026/11/10 12:31:13,916 [DEBUG] [main] updateSocioRest(SocioControllerTest.java:112) - updateSocioRest
+ 2026/11/10 12:31:13,922 [DEBUG] [main] update(SocioImpl.java:46) - update SocioReq(id=4, cognome=Blufardi, nome=null, codiceFiscale=null, email=null)
+ ]]></system-out>
+  </testcase>
+  <testcase name="updateSocioErrorRest" classname="com.betacom.jpa.socio.SocioControllerTest" time="0.035">
+    <system-out><![CDATA[2026/11/10 12:31:13,964 [DEBUG] [main] updateSocioErrorRest(SocioControllerTest.java:127) - updateSocioRest
+ 2026/11/10 12:31:13,984 [DEBUG] [main] get(MessaggioImpl.java:28) -  get socio-no-id
+ 2026/11/10 12:31:13,993 [DEBUG] [main] updateSocioErrorRest(SocioControllerTest.java:142) - error socio-no-id
+ ]]></system-out>
+  </testcase>
+  <testcase name="ListRest" classname="com.betacom.jpa.socio.SocioControllerTest" time="0.072">
+    <system-out><![CDATA[2026/11/10 12:31:14,004 [DEBUG] [main] ListRest(SocioControllerTest.java:150) - ListRest
+ 2026/11/10 12:31:14,012 [DEBUG] [main] list(SocioImpl.java:75) - list :null / null / Bl / null
+ 2026/11/10 12:31:14,069 [DEBUG] [main] lambda$ListRest$0(SocioControllerTest.java:165) - SocioDTO(id=4, cognome=Blufardi, nome=Antonio, codiceFiascale=DLA34844948, email=ad@tin.it, certificato=null, abbonamento=[])
+ ]]></system-out>
+  </testcase>
+  <testcase name="deleteRest" classname="com.betacom.jpa.socio.SocioControllerTest" time="0.038">
+    <system-out><![CDATA[2026/11/10 12:31:14,078 [DEBUG] [main] deleteRest(SocioControllerTest.java:171) - deleteRest
+ 2026/11/10 12:31:14,081 [DEBUG] [main] delete(SocioImpl.java:66) - delete 1
+ ]]></system-out>
+  </testcase>
+  <testcase name="deleteRest" classname="com.betacom.jpa.attivita.AttivitaControllerTest" time="0.029">
+    <system-out><![CDATA[2026/11/10 12:31:14,554 [DEBUG] [main] deleteRest(AttivitaControllerTest.java:129) - deleteRest
+ 2026/11/10 12:31:14,556 [DEBUG] [main] delete(AttivitaImpl.java:63) - delete 3
+ 2026/11/10 12:31:14,568 [DEBUG] [main] delete(AttivitaImpl.java:71) - Attivita cancellata
+ ]]></system-out>
+  </testcase>
+  <testcase name="deleteRest" classname="com.betacom.jpa.abbonamento.AbbonamentoControllerTest" time="0.05">
+    <system-out><![CDATA[2026/11/10 12:31:15,101 [DEBUG] [main] deleteRest(AbbonamentoControllerTest.java:209) - deleteRest
+ 2026/11/10 12:31:15,104 [DEBUG] [main] create(AbbonamentoImpl.java:35) - create AbbonamentoReq(id=null, dataAbbonamento=2026-11-10, durataAbbonamento=null, socioID=2, attivitaID=null)
+ 2026/11/10 12:31:15,117 [DEBUG] [main] delete(AbbonamentoImpl.java:67) - delete 7 / 2
+ ]]></system-out>
+  </testcase>
+  <testcase name="createAttivitaTest" classname="com.betacom.jpa.attivita.AttivitaServiceTest" time="0.062">
+    <system-out><![CDATA[2026/11/10 12:31:14,128 [INFO] [main] detectDefaultConfigurationClasses(AnnotationConfigContextLoaderUtils.java:82) - Could not detect default configuration classes for test class [com.betacom.jpa.attivita.AttivitaServiceTest]: AttivitaServiceTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+ 2026/11/10 12:31:14,157 [INFO] [main] getOrFindConfigurationClasses(SpringBootTestContextBootstrapper.java:199) - Found @SpringBootConfiguration com.betacom.jpa.ProjectJpaApplication for test class com.betacom.jpa.attivita.AttivitaServiceTest
+ 2026/11/10 12:31:14,158 [INFO] [main] detectDefaultConfigurationClasses(AnnotationConfigContextLoaderUtils.java:82) - Could not detect default configuration classes for test class [com.betacom.jpa.attivita.AttivitaServiceTest]: AttivitaServiceTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+ 2026/11/10 12:31:14,160 [INFO] [main] getOrFindConfigurationClasses(SpringBootTestContextBootstrapper.java:199) - Found @SpringBootConfiguration com.betacom.jpa.ProjectJpaApplication for test class com.betacom.jpa.attivita.AttivitaServiceTest
+ 2026/11/10 12:31:14,189 [DEBUG] [main] createAttivitaTest(AttivitaServiceTest.java:42) - Create-list Attivita Service
+ ]]></system-out>
+  </testcase>
+  <testcase name="createAttivitaExistError" classname="com.betacom.jpa.attivita.AttivitaServiceTest" time="0.027">
+    <system-out><![CDATA[2026/11/10 12:31:14,244 [DEBUG] [main] createAttivitaExistError(AttivitaServiceTest.java:66) - createAttivitaExistError
+ ]]></system-out>
+  </testcase>
+  <testcase name="updateAttivitaNotFoundError" classname="com.betacom.jpa.attivita.AttivitaServiceTest" time="0.018">
+    <system-out><![CDATA[2026/11/10 12:31:14,269 [DEBUG] [main] updateAttivitaNotFoundError(AttivitaServiceTest.java:87) - updateAttivitaNotFoundError
+ 2026/11/10 12:31:14,271 [DEBUG] [main] update(AttivitaImpl.java:41) - update AttivitaReq(id=9999, descrizione=NUOVA DESCRIZIONE, prezzo=null)
+ ]]></system-out>
+  </testcase>
+  <testcase name="deleteAttivitaNotFoundError" classname="com.betacom.jpa.attivita.AttivitaServiceTest" time="0.017">
+    <system-out><![CDATA[2026/11/10 12:31:14,289 [DEBUG] [main] deleteAttivitaNotFoundError(AttivitaServiceTest.java:99) - deleteAttivitaNotFoundError
+ 2026/11/10 12:31:14,291 [DEBUG] [main] delete(AttivitaImpl.java:63) - delete 9999
+ ]]></system-out>
+  </testcase>
+  <testcase name="createAttivitaRest" classname="com.betacom.jpa.attivita.AttivitaControllerTest" time="0.077">
+    <system-out><![CDATA[2026/11/10 12:31:14,308 [INFO] [main] detectDefaultConfigurationClasses(AnnotationConfigContextLoaderUtils.java:82) - Could not detect default configuration classes for test class [com.betacom.jpa.attivita.AttivitaControllerTest]: AttivitaControllerTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+ 2026/11/10 12:31:14,319 [INFO] [main] getOrFindConfigurationClasses(SpringBootTestContextBootstrapper.java:199) - Found @SpringBootConfiguration com.betacom.jpa.ProjectJpaApplication for test class com.betacom.jpa.attivita.AttivitaControllerTest
+ 2026/11/10 12:31:14,324 [INFO] [main] detectDefaultConfigurationClasses(AnnotationConfigContextLoaderUtils.java:82) - Could not detect default configuration classes for test class [com.betacom.jpa.attivita.AttivitaControllerTest]: AttivitaControllerTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+ 2026/11/10 12:31:14,328 [INFO] [main] getOrFindConfigurationClasses(SpringBootTestContextBootstrapper.java:199) - Found @SpringBootConfiguration com.betacom.jpa.ProjectJpaApplication for test class com.betacom.jpa.attivita.AttivitaControllerTest
+ 2026/11/10 12:31:14,389 [DEBUG] [main] createAttivitaRest(AttivitaControllerTest.java:61) - createAttivitaRest
+ ]]></system-out>
+  </testcase>
+  <testcase name="createAttivitaErrorRest" classname="com.betacom.jpa.attivita.AttivitaControllerTest" time="0.029">
+    <system-out><![CDATA[2026/11/10 12:31:14,438 [DEBUG] [main] createAttivitaErrorRest(AttivitaControllerTest.java:76) - createAttivitaErrorRest
+ 2026/11/10 12:31:14,442 [DEBUG] [main] get(MessaggioImpl.java:28) -  get attiv-no-desc
+ ]]></system-out>
+  </testcase>
+  <testcase name="updateAttivitaRest" classname="com.betacom.jpa.attivita.AttivitaControllerTest" time="0.03">
+    <system-out><![CDATA[2026/11/10 12:31:14,469 [DEBUG] [main] updateAttivitaRest(AttivitaControllerTest.java:90) - updateAttivitaRest
+ 2026/11/10 12:31:14,473 [DEBUG] [main] update(AttivitaImpl.java:41) - update AttivitaReq(id=3, descrizione=YOGA POST-TEST, prezzo=25)
+ ]]></system-out>
+  </testcase>
+  <testcase name="updateAttivitaErrorRest" classname="com.betacom.jpa.attivita.AttivitaControllerTest" time="0.018">
+    <system-out><![CDATA[2026/11/10 12:31:14,500 [DEBUG] [main] updateAttivitaErrorRest(AttivitaControllerTest.java:106) - updateAttivitaErrorRest
+ 2026/11/10 12:31:14,504 [DEBUG] [main] get(MessaggioImpl.java:28) -  get attiv-no-id
+ ]]></system-out>
+  </testcase>
+  <testcase name="listRest" classname="com.betacom.jpa.attivita.AttivitaControllerTest" time="0.028">
+    <system-out><![CDATA[2026/11/10 12:31:14,524 [DEBUG] [main] listRest(AttivitaControllerTest.java:120) - listRest
+ ]]></system-out>
+  </testcase>
+  <testcase name="createAbbonamentoTest" classname="com.betacom.jpa.abbonamento.AbbonamentoServiceTest" time="0.054">
+    <system-out><![CDATA[2026/11/10 12:31:14,591 [INFO] [main] detectDefaultConfigurationClasses(AnnotationConfigContextLoaderUtils.java:82) - Could not detect default configuration classes for test class [com.betacom.jpa.abbonamento.AbbonamentoServiceTest]: AbbonamentoServiceTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+ 2026/11/10 12:31:14,622 [INFO] [main] getOrFindConfigurationClasses(SpringBootTestContextBootstrapper.java:199) - Found @SpringBootConfiguration com.betacom.jpa.ProjectJpaApplication for test class com.betacom.jpa.abbonamento.AbbonamentoServiceTest
+ 2026/11/10 12:31:14,624 [INFO] [main] detectDefaultConfigurationClasses(AnnotationConfigContextLoaderUtils.java:82) - Could not detect default configuration classes for test class [com.betacom.jpa.abbonamento.AbbonamentoServiceTest]: AbbonamentoServiceTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+ 2026/11/10 12:31:14,628 [INFO] [main] getOrFindConfigurationClasses(SpringBootTestContextBootstrapper.java:199) - Found @SpringBootConfiguration com.betacom.jpa.ProjectJpaApplication for test class com.betacom.jpa.abbonamento.AbbonamentoServiceTest
+ 2026/11/10 12:31:14,657 [DEBUG] [main] createAbbonamentoTest(AbbonamentoServiceTest.java:61) - Create-list Abbonamento Service
+ 2026/11/10 12:31:14,658 [DEBUG] [main] create(AbbonamentoImpl.java:35) - create AbbonamentoReq(id=null, dataAbbonamento=2026-11-10, durataAbbonamento=12, socioID=2, attivitaID=null)
+ 2026/11/10 12:31:14,673 [DEBUG] [main] create(AbbonamentoImpl.java:35) - create AbbonamentoReq(id=null, dataAbbonamento=2026-11-20, durataAbbonamento=null, socioID=2, attivitaID=null)
+ 2026/11/10 12:31:14,682 [DEBUG] [main] listBySocio(AbbonamentoImpl.java:81) - listBySocio 2
+ ]]></system-out>
+  </testcase>
+  <testcase name="createAbbonamentoSocioNonTrovatoError" classname="com.betacom.jpa.abbonamento.AbbonamentoServiceTest" time="0.023">
+    <system-out><![CDATA[2026/11/10 12:31:14,710 [DEBUG] [main] createAbbonamentoSocioNonTrovatoError(AbbonamentoServiceTest.java:91) - createAbbonamentoSocioNonTrovatoError
+ 2026/11/10 12:31:14,711 [DEBUG] [main] create(AbbonamentoImpl.java:35) - create AbbonamentoReq(id=null, dataAbbonamento=2026-11-10, durataAbbonamento=null, socioID=9999, attivitaID=null)
+ ]]></system-out>
+  </testcase>
+  <testcase name="createAbbonamentoAttivitaError" classname="com.betacom.jpa.abbonamento.AbbonamentoServiceTest" time="0.021">
+    <system-out><![CDATA[2026/11/10 12:31:14,731 [DEBUG] [main] createAbbonamentoAttivitaError(AbbonamentoServiceTest.java:103) - createAbbonamentoAttivitaError
+ 2026/11/10 12:31:14,732 [DEBUG] [main] createAbbonamentoAttivita(AbbonamentoImpl.java:89) - createAbbonamentoAttivita : AbbonamentoReq(id=9999, dataAbbonamento=null, durataAbbonamento=null, socioID=null, attivitaID=1)
+ ]]></system-out>
+  </testcase>
+  <testcase name="createAbbonamentoRest" classname="com.betacom.jpa.abbonamento.AbbonamentoControllerTest" time="0.059">
+    <system-out><![CDATA[2026/11/10 12:31:14,747 [INFO] [main] detectDefaultConfigurationClasses(AnnotationConfigContextLoaderUtils.java:82) - Could not detect default configuration classes for test class [com.betacom.jpa.abbonamento.AbbonamentoControllerTest]: AbbonamentoControllerTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+ 2026/11/10 12:31:14,754 [INFO] [main] getOrFindConfigurationClasses(SpringBootTestContextBootstrapper.java:199) - Found @SpringBootConfiguration com.betacom.jpa.ProjectJpaApplication for test class com.betacom.jpa.abbonamento.AbbonamentoControllerTest
+ 2026/11/10 12:31:14,757 [INFO] [main] detectDefaultConfigurationClasses(AnnotationConfigContextLoaderUtils.java:82) - Could not detect default configuration classes for test class [com.betacom.jpa.abbonamento.AbbonamentoControllerTest]: AbbonamentoControllerTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+ 2026/11/10 12:31:14,760 [INFO] [main] getOrFindConfigurationClasses(SpringBootTestContextBootstrapper.java:199) - Found @SpringBootConfiguration com.betacom.jpa.ProjectJpaApplication for test class com.betacom.jpa.abbonamento.AbbonamentoControllerTest
+ 2026/11/10 12:31:14,796 [DEBUG] [main] createAbbonamentoRest(AbbonamentoControllerTest.java:87) - createAbbonamentoRest
+ 2026/11/10 12:31:14,816 [DEBUG] [main] create(AbbonamentoImpl.java:35) - create AbbonamentoReq(id=null, dataAbbonamento=2026-11-10, durataAbbonamento=12, socioID=2, attivitaID=null)
+ ]]></system-out>
+  </testcase>
+  <testcase name="createAbbonamentoErrorRest" classname="com.betacom.jpa.abbonamento.AbbonamentoControllerTest" time="0.033">
+    <system-out><![CDATA[2026/11/10 12:31:14,853 [DEBUG] [main] createAbbonamentoErrorRest(AbbonamentoControllerTest.java:103) - createAbbonamentoErrorRest
+ 2026/11/10 12:31:14,857 [DEBUG] [main] get(MessaggioImpl.java:28) -  get abbo-no-data
+ ]]></system-out>
+  </testcase>
+  <testcase name="listBySocioRest" classname="com.betacom.jpa.abbonamento.AbbonamentoControllerTest" time="0.029">
+    <system-out><![CDATA[2026/11/10 12:31:14,883 [DEBUG] [main] listBySocioRest(AbbonamentoControllerTest.java:117) - listBySocioRest
+ 2026/11/10 12:31:14,887 [DEBUG] [main] listBySocio(AbbonamentoImpl.java:81) - listBySocio 2
+ ]]></system-out>
+  </testcase>
+  <testcase name="updateAbbonamentoRest" classname="com.betacom.jpa.abbonamento.AbbonamentoControllerTest" time="0.046">
+    <system-out><![CDATA[2026/11/10 12:31:14,914 [DEBUG] [main] updateAbbonamentoRest(AbbonamentoControllerTest.java:128) - updateAbbonamentoRest
+ 2026/11/10 12:31:14,918 [DEBUG] [main] create(AbbonamentoImpl.java:35) - create AbbonamentoReq(id=null, dataAbbonamento=2026-11-10, durataAbbonamento=6, socioID=2, attivitaID=null)
+ 2026/11/10 12:31:14,931 [DEBUG] [main] update(AbbonamentoImpl.java:49) - update AbbonamentoReq(id=4, dataAbbonamento=null, durataAbbonamento=24, socioID=2, attivitaID=null)
+ ]]></system-out>
+  </testcase>
+  <testcase name="createAbbonamentoAttivitaRest" classname="com.betacom.jpa.abbonamento.AbbonamentoControllerTest" time="0.065">
+    <system-out><![CDATA[2026/11/10 12:31:14,968 [DEBUG] [main] createAbbonamentoAttivitaRest(AbbonamentoControllerTest.java:156) - createAbbonamentoAttivitaRest
+ 2026/11/10 12:31:14,971 [DEBUG] [main] create(AbbonamentoImpl.java:35) - create AbbonamentoReq(id=null, dataAbbonamento=2026-11-10, durataAbbonamento=null, socioID=2, attivitaID=null)
+ 2026/11/10 12:31:14,986 [DEBUG] [main] createAbbonamentoAttivita(AbbonamentoImpl.java:89) - createAbbonamentoAttivita : AbbonamentoReq(id=5, dataAbbonamento=null, durataAbbonamento=null, socioID=null, attivitaID=4)
+ ]]></system-out>
+  </testcase>
+  <testcase name="deleteAbbonamentoAttivitaRest" classname="com.betacom.jpa.abbonamento.AbbonamentoControllerTest" time="0.064">
+    <system-out><![CDATA[2026/11/10 12:31:15,031 [DEBUG] [main] deleteAbbonamentoAttivitaRest(AbbonamentoControllerTest.java:181) - deleteAbbonamentoAttivitaRest
+ 2026/11/10 12:31:15,034 [DEBUG] [main] create(AbbonamentoImpl.java:35) - create AbbonamentoReq(id=null, dataAbbonamento=2026-11-10, durataAbbonamento=null, socioID=2, attivitaID=null)
+ 2026/11/10 12:31:15,046 [DEBUG] [main] createAbbonamentoAttivita(AbbonamentoImpl.java:89) - createAbbonamentoAttivita : AbbonamentoReq(id=6, dataAbbonamento=null, durataAbbonamento=null, socioID=null, attivitaID=4)
+ 2026/11/10 12:31:15,061 [DEBUG] [main] deleteAbbonamentoAttivita(AbbonamentoImpl.java:107) - deleteAbbonamentoAttivita 6 / 4
+ ]]></system-out>
+  </testcase>
+  <testcase name="updateCertificatoRest" classname="com.betacom.jpa.certificato.CertificatoControllerTest" time="0.059">
+    <system-out><![CDATA[2026/11/10 12:31:15,132 [INFO] [main] detectDefaultConfigurationClasses(AnnotationConfigContextLoaderUtils.java:82) - Could not detect default configuration classes for test class [com.betacom.jpa.certificato.CertificatoControllerTest]: CertificatoControllerTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+ 2026/11/10 12:31:15,163 [INFO] [main] getOrFindConfigurationClasses(SpringBootTestContextBootstrapper.java:199) - Found @SpringBootConfiguration com.betacom.jpa.ProjectJpaApplication for test class com.betacom.jpa.certificato.CertificatoControllerTest
+ 2026/11/10 12:31:15,167 [INFO] [main] detectDefaultConfigurationClasses(AnnotationConfigContextLoaderUtils.java:82) - Could not detect default configuration classes for test class [com.betacom.jpa.certificato.CertificatoControllerTest]: CertificatoControllerTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+ 2026/11/10 12:31:15,173 [INFO] [main] getOrFindConfigurationClasses(SpringBootTestContextBootstrapper.java:199) - Found @SpringBootConfiguration com.betacom.jpa.ProjectJpaApplication for test class com.betacom.jpa.certificato.CertificatoControllerTest
+ 2026/11/10 12:31:15,203 [DEBUG] [main] updateCertificatoRest(CertificatoControllerTest.java:75) - updateCertificatoRest
+ 2026/11/10 12:31:15,216 [DEBUG] [main] updateCertificato(CertificatoImpl.java:27) - Begin updateCertificato CertificatoReq(tipo=true, dataCerticifato=2026-11-10, socioID=2)
+ 2026/11/10 12:31:15,219 [DEBUG] [main] updateCertificato(CertificatoImpl.java:34) - new certificato per 2
+ ]]></system-out>
+  </testcase>
+  <testcase name="updateCertificatoErrorRest" classname="com.betacom.jpa.certificato.CertificatoControllerTest" time="0.05">
+    <system-out><![CDATA[2026/11/10 12:31:15,276 [DEBUG] [main] updateCertificatoErrorRest(CertificatoControllerTest.java:90) - updateCertificatoErrorRest
+ 2026/11/10 12:31:15,280 [DEBUG] [main] get(MessaggioImpl.java:28) -  get certif-no-data
+ ]]></system-out>
+  </testcase>
+  <testcase name="updateCertificatoNuovoTest" classname="com.betacom.jpa.certificato.CertificatoServiceTest" time="0.066">
+    <system-out><![CDATA[2026/11/10 12:31:15,294 [INFO] [main] detectDefaultConfigurationClasses(AnnotationConfigContextLoaderUtils.java:82) - Could not detect default configuration classes for test class [com.betacom.jpa.certificato.CertificatoServiceTest]: CertificatoServiceTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+ 2026/11/10 12:31:15,297 [INFO] [main] getOrFindConfigurationClasses(SpringBootTestContextBootstrapper.java:199) - Found @SpringBootConfiguration com.betacom.jpa.ProjectJpaApplication for test class com.betacom.jpa.certificato.CertificatoServiceTest
+ 2026/11/10 12:31:15,302 [INFO] [main] detectDefaultConfigurationClasses(AnnotationConfigContextLoaderUtils.java:82) - Could not detect default configuration classes for test class [com.betacom.jpa.certificato.CertificatoServiceTest]: CertificatoServiceTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+ 2026/11/10 12:31:15,304 [INFO] [main] getOrFindConfigurationClasses(SpringBootTestContextBootstrapper.java:199) - Found @SpringBootConfiguration com.betacom.jpa.ProjectJpaApplication for test class com.betacom.jpa.certificato.CertificatoServiceTest
+ 2026/11/10 12:31:15,322 [DEBUG] [main] updateCertificatoNuovoTest(CertificatoServiceTest.java:49) - updateCertificatoNuovoTest
+ 2026/11/10 12:31:15,342 [DEBUG] [main] updateCertificato(CertificatoImpl.java:27) - Begin updateCertificato CertificatoReq(tipo=null, dataCerticifato=2026-11-10, socioID=2)
+ 2026/11/10 12:31:15,347 [DEBUG] [main] updateCertificato(CertificatoImpl.java:34) - new certificato per 2
+ ]]></system-out>
+  </testcase>
+  <testcase name="updateCertificatoEsistenteTest" classname="com.betacom.jpa.certificato.CertificatoServiceTest" time="0.033">
+    <system-out><![CDATA[2026/11/10 12:31:15,386 [DEBUG] [main] updateCertificatoEsistenteTest(CertificatoServiceTest.java:71) - updateCertificatoEsistenteTest
+ 2026/11/10 12:31:15,398 [DEBUG] [main] updateCertificato(CertificatoImpl.java:27) - Begin updateCertificato CertificatoReq(tipo=true, dataCerticifato=2026-11-10, socioID=2)
+ ]]></system-out>
+  </testcase>
+  <testcase name="updateCertificatoSocioNonTrovatoError" classname="com.betacom.jpa.certificato.CertificatoServiceTest" time="0.007">
+    <system-out><![CDATA[2026/11/10 12:31:15,421 [DEBUG] [main] updateCertificatoSocioNonTrovatoError(CertificatoServiceTest.java:95) - updateCertificatoSocioNonTrovatoError
+ 2026/11/10 12:31:15,422 [DEBUG] [main] updateCertificato(CertificatoImpl.java:27) - Begin updateCertificato CertificatoReq(tipo=null, dataCerticifato=2026-11-10, socioID=9999)
+ ]]></system-out>
+  </testcase>
+</testsuite>
