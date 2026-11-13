@@ -1,7 +1,6 @@
 package com.betacom.jpa.services.implmentations;
 
 import java.util.List;
-import java.util.Optional;
 
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
@@ -12,7 +11,6 @@ import com.betacom.jpa.exceptions.AcademyException;
 import com.betacom.jpa.mapper.SocioMap;
 import com.betacom.jpa.models.Socio;
 import com.betacom.jpa.repositories.ISocioRepository;
-import com.betacom.jpa.services.interfaces.IMessaggioServices;
 import com.betacom.jpa.services.interfaces.ISocioServices;
 
 import lombok.RequiredArgsConstructor;
@@ -101,6 +99,4 @@ public class SocioImpl implements ISocioServices{
 				.orElseThrow(() -> new AcademyException("socio-ntfnd"));
 		return SocioMap.buildSocioDTO(soc);
 	}
-	
-
 }

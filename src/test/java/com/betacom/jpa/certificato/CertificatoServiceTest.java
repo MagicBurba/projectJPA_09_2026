@@ -49,7 +49,7 @@ public class CertificatoServiceTest {
 		log.debug("updateCertificatoNuovoTest");
 		try {
 			CertificatoReq req = new CertificatoReq();
-			req.setDataCerticifato(LocalDate.now());
+			req.setDataCertificato(LocalDate.now());
 			req.setSocioID(getTestSocioId());
 
 			certS.updateCertificato(req);
@@ -71,7 +71,7 @@ public class CertificatoServiceTest {
 		log.debug("updateCertificatoEsistenteTest");
 		try {
 			CertificatoReq reqUpdate = new CertificatoReq();
-			reqUpdate.setDataCerticifato(LocalDate.now());
+			reqUpdate.setDataCertificato(LocalDate.now());
 			reqUpdate.setSocioID(getTestSocioId());
 			reqUpdate.setTipo(true); 
 			
@@ -82,7 +82,7 @@ public class CertificatoServiceTest {
 
 			Assertions.assertThat(cert).isNotNull();
 			Assertions.assertThat(cert.getTipo()).isTrue();
-			Assertions.assertThat(cert.getDataCerticifato()).isEqualTo(LocalDate.now());
+			Assertions.assertThat(cert.getDataCertificato()).isEqualTo(LocalDate.now());
 
 		} catch (Exception e) {
 			new AssertionError("Errore durante l'aggiornamento del certificato esistente: " + e.getMessage());
@@ -95,7 +95,7 @@ public class CertificatoServiceTest {
 		log.debug("updateCertificatoSocioNonTrovatoError");
 
 		CertificatoReq req = new CertificatoReq();
-		req.setDataCerticifato(LocalDate.now());
+		req.setDataCertificato(LocalDate.now());
 		req.setSocioID(9999); 
 
 		assertThrows(Exception.class, () -> certS.updateCertificato(req));

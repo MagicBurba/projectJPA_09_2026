@@ -26,6 +26,6 @@ public class Certificato {
 	private Boolean tipo;  // false normale true agonistico
 
 	@Column (name="data_certificato")
-	private LocalDate dataCerticifato;
+	private LocalDate dataCertificato;
 	
 }

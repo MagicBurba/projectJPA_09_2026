@@ -1,5 +1,7 @@
 package com.betacom.jpa.services.implmentations;
 
+import java.util.List;
+
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
 
@@ -36,12 +38,32 @@ public class CertificatoImpl implements ICertificatoServices{
 		} else 
 			cer = soc.getCertificato();
 		
-		cer.setDataCerticifato(req.getDataCerticifato());
+		cer.setDataCertificato(req.getDataCertificato());
 		cer.setTipo(req.getTipo() == null ? false : req.getTipo());
 		
 		soc.setCertificato(cerR.save(cer));
 		socioR.save(soc);
 		
+	}
+	@Transactional
+	@Override
+	public void deleteCertificato(Integer id) throws Exception {
+		log.debug("delete certificato {}", id);
+		
+		Certificato cert = cerR.findById(id)
+				.orElseThrow(() -> new AcademyException("certificato-ntfnd"));
+		
+		// Troviamo il socio ciclando (metodo grezzo ma funzionante se non vuoi toccare il repo)
+		List<Socio> tuttiI = socioR.findAll();
+		for(Socio s : tuttiI) {
+			if (s.getCertificato() != null && s.getCertificato().getId().equals(id)) {
+				s.setCertificato(null);
+				socioR.save(s);
+				break;
+			}
+		}
+		
+		cerR.delete(cert);
 	}
 
 }

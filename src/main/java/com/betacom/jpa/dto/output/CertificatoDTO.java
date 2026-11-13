@@ -18,6 +18,6 @@ import lombok.ToString;
 public class CertificatoDTO {
 	private Integer id;
 	private String tipo;  // false normale true agonistico  
-	private LocalDate dataCerticifato;
+	private LocalDate dataCertificato;
 
 }

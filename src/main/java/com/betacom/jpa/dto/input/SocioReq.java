@@ -3,14 +3,19 @@ package com.betacom.jpa.dto.input;
 import jakarta.validation.constraints.Email;
 import jakarta.validation.constraints.NotBlank;
 import jakarta.validation.constraints.NotNull;
+import lombok.AllArgsConstructor;
 import lombok.Builder;
 import lombok.Getter;
+import lombok.NoArgsConstructor;
 import lombok.Setter;
 import lombok.ToString;
 
 @Setter
 @Getter
+@Builder
 @ToString
+@NoArgsConstructor
+@AllArgsConstructor
 public class SocioReq {
 	@NotNull(groups = ValidationGroup.Update.class , message = "socio-no-id" )
 	private Integer id;

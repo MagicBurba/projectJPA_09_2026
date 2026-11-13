@@ -16,7 +16,7 @@ public class CertificatoReq {
 	private Boolean tipo;  // false normale true agonistico
 	@NotNull(groups = {ValidationGroup.Create.class , ValidationGroup.Update.class} , message = "certif-no-data" )
 	@JsonFormat(pattern = "yyyy-MM-dd")
-	private LocalDate dataCerticifato;
+	private LocalDate dataCertificato;
 	
 	@NotNull(groups = {ValidationGroup.Create.class , ValidationGroup.Update.class} , message = "socio-no-id" )	
 	private Integer socioID;

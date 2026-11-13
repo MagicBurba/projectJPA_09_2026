@@ -3,6 +3,8 @@ package com.betacom.jpa.controllers;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
 import org.springframework.validation.annotation.Validated;
+import org.springframework.web.bind.annotation.DeleteMapping;
+import org.springframework.web.bind.annotation.PathVariable;
 import org.springframework.web.bind.annotation.PutMapping;
 import org.springframework.web.bind.annotation.RequestBody;
 import org.springframework.web.bind.annotation.RequestMapping;
@@ -35,5 +37,14 @@ public class CertificatoController {
 				.msg("update certificato sucessfull")
 				.build()
 				);
+	}
+	
+	@DeleteMapping("/delete/{id}")
+	public ResponseEntity<ResponseDTO> delete(@PathVariable Integer id) throws Exception {
+		CertS.deleteCertificato(id);
+		return ResponseEntity.ok(ResponseDTO.builder()
+				.msg("delete certificato successfull")
+				.build()
+		);
 	}
 }

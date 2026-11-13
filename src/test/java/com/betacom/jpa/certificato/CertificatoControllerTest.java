@@ -75,7 +75,7 @@ public class CertificatoControllerTest {
 		log.debug("updateCertificatoRest");
 
 		CertificatoReq req = new CertificatoReq();
-		req.setDataCerticifato(LocalDate.now());
+		req.setDataCertificato(LocalDate.now());
 		req.setSocioID(testSocioId);
 		req.setTipo(true);
 		mockMvc.perform(put("/rest/certificato/update")
