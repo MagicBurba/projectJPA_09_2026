@@ -1,5 +1,6 @@
 package com.betacom.jpa.services.implmentations;
 
+import java.time.LocalDate;
 import java.util.List;
 
 import org.springframework.stereotype.Service;
@@ -26,7 +27,7 @@ public class SocioImpl implements ISocioServices{
 	@Transactional
 	@Override
 	public void create(SocioReq req) throws Exception {
-		log.debug("create ()", req);
+		log.debug("create {}", req);
 		if (socioR.existsByCodiceFiscale(req.getCodiceFiscale()))
 			throw new AcademyException("cfisc-fnd");
 		
@@ -98,5 +99,16 @@ public class SocioImpl implements ISocioServices{
 		Socio soc = socioR.findById(id)
 				.orElseThrow(() -> new AcademyException("socio-ntfnd"));
 		return SocioMap.buildSocioDTO(soc);
+	}
+	@Override
+	public List<SocioDTO> listCertificatoScaduto() throws Exception {
+		log.debug("listCertificatoScaduto");
+		List<Socio> lS = socioR.findAll();
+		List<Socio> r = lS.stream()
+			    .filter(s -> s.getCertificato() == null ||
+			        s.getCertificato().getDataCertificato().plusYears(1)
+			            .isBefore(LocalDate.now()))
+			    .toList();
+		return SocioMap.buildSocioDTO(r);
 	}
 }

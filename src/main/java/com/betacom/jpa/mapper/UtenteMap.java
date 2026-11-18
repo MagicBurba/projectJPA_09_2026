@@ -1,0 +1,24 @@
+package com.betacom.jpa.mapper;
+
+import java.util.List;
+
+import com.betacom.jpa.dto.output.UtenteDTO;
+import com.betacom.jpa.models.Utente;
+
+public class UtenteMap {
+	
+	public static List<UtenteDTO> buildUtenteDTO(List<Utente> lU) {
+		return lU.stream()
+				.map(a -> buildUtenteDTO(a))
+				.toList();		
+	}
+	
+	public static UtenteDTO buildUtenteDTO(Utente a) {
+		return UtenteDTO.builder()
+				.userName(a.getUserName())
+				.email(a.getEmail())
+				.pwd(a.getPwd())
+				.role(a.getRole().toString())
+				.build();
+	}
+}

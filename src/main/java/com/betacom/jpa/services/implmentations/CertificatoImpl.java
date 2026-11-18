@@ -53,7 +53,6 @@ public class CertificatoImpl implements ICertificatoServices{
 		Certificato cert = cerR.findById(id)
 				.orElseThrow(() -> new AcademyException("certificato-ntfnd"));
 		
-		// Troviamo il socio ciclando (metodo grezzo ma funzionante se non vuoi toccare il repo)
 		List<Socio> tuttiI = socioR.findAll();
 		for(Socio s : tuttiI) {
 			if (s.getCertificato() != null && s.getCertificato().getId().equals(id)) {
