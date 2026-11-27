@@ -67,7 +67,7 @@ public class PersoneController {
 	
 	@GetMapping("/getById")
 	public ResponseEntity<Object> getById(@RequestParam Integer id) throws Exception{
-		return ResponseEntity.ok(perS.list());
+		return ResponseEntity.ok(perS.getById(id));
 	}
 	
 }
